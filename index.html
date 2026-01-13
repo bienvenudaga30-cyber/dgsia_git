@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotonou Video Club - Analyse des Usages</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header avec date -->
+    <header class="dashboard-header">
+        <div class="header-date">13/01/2026 18:13</div>
+        <h1 class="main-title">Cotonou Video Club</h1>
+        <p class="subtitle">Analyse des Usages et Comportements Clients - Présentation Interactive</p>
+    </header>
+
+    <!-- Section infos principales -->
+    <section class="stats-overview">
+        <div class="period-info">
+            <div class="period-card">
+                <i class="fas fa-calendar-alt"></i>
+                <div>
+                    <h3>Période d'analyse</h3>
+                    <p>24 mai 2005 - 14 février 2006</p>
+                    <span class="days-count">266 jours</span>
+                </div>
+            </div>
+            <div class="period-card">
+                <i class="fas fa-users"></i>
+                <div>
+                    <h3>Base clients</h3>
+                    <p>599 clients analysés</p>
+                    <span class="count">16,044 locations</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- KPI Cards -->
+        <div class="kpi-grid">
+            <!-- Chiffre d'Affaires -->
+            <div class="kpi-card revenue">
+                <div class="kpi-header">
+                    <h3>Chiffre d'Affaires</h3>
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="kpi-main">
+                    <div class="kpi-value">67 406,56 $</div>
+                    <div class="kpi-details">
+                        <div class="detail-item">
+                            <span class="label">Par jour</span>
+                            <span class="value positive">253,41 $</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Évolution</span>
+                            <span class="value positive">+21,7%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="kpi-trend">
+                    <div class="trend-bar positive" style="width: 73%"></div>
+                </div>
+            </div>
+
+            <!-- Total Locations -->
+            <div class="kpi-card locations">
+                <div class="kpi-header">
+                    <h3>Total Locations</h3>
+                    <i class="fas fa-film"></i>
+                </div>
+                <div class="kpi-main">
+                    <div class="kpi-value">16 044</div>
+                    <div class="kpi-details">
+                        <div class="detail-item">
+                            <span class="label">Par jour</span>
+                            <span class="value">60 locations</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Durée</span>
+                            <span class="value">266 jours</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Clients Actifs -->
+            <div class="kpi-card clients">
+                <div class="kpi-header">
+                    <h3>Clients Actifs</h3>
+                    <i class="fas fa-user-check"></i>
+                </div>
+                <div class="kpi-main">
+                    <div class="kpi-value">584 / 599</div>
+                    <div class="kpi-details">
+                        <div class="detail-item">
+                            <span class="label">Taux</span>
+                            <span class="value excellent">97,5%</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Statut</span>
+                            <span class="value excellent">Excellent</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="kpi-trend">
+                    <div class="trend-bar excellent" style="width: 97%"></div>
+                </div>
+            </div>
+
+            <!-- Panier Moyen -->
+            <div class="kpi-card basket">
+                <div class="kpi-header">
+                    <h3>Panier Moyen</h3>
+                    <i class="fas fa-shopping-basket"></i>
+                </div>
+                <div class="kpi-main">
+                    <div class="kpi-value">4,20 $</div>
+                    <div class="kpi-details">
+                        <div class="detail-item">
+                            <span class="label">Par location</span>
+                            <span class="value">0-11,99 $</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="price-range">
+                    <div class="range-bar">
+                        <div class="range-fill" style="width: 35%"></div>
+                        <div class="range-label">4,20$</div>
+                    </div>
+                    <div class="range-limits">
+                        <span>0$</span>
+                        <span>11,99$</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Durée Moyenne -->
+            <div class="kpi-card duration">
+                <div class="kpi-header">
+                    <h3>Durée Moyenne</h3>
+                    <i class="fas fa-clock"></i>
+                </div>
+                <div class="kpi-main">
+                    <div class="kpi-value">5,2 jours</div>
+                    <div class="kpi-details">
+                        <div class="detail-item">
+                            <span class="label">4-7 jours</span>
+                            <span class="value">43,92%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="duration-distribution">
+                    <div class="duration-bar">
+                        <div class="duration-segment short" style="width: 25%"></div>
+                        <div class="duration-segment medium active" style="width: 44%"></div>
+                        <div class="duration-segment long" style="width: 31%"></div>
+                    </div>
+                    <div class="duration-labels">
+                        <span>Court</span>
+                        <span>Moyen</span>
+                        <span>Long</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Taux Retour -->
+            <div class="kpi-card returns">
+                <div class="kpi-header">
+                    <h3>Taux Retour Films</h3>
+                    <i class="fas fa-undo"></i>
+                </div>
+                <div class="kpi-main">
+                    <div class="kpi-value positive">98,86%</div>
+                    <div class="kpi-details">
+                        <div class="detail-item">
+                            <span class="label">Non retourné</span>
+                            <span class="value negative">1,14%</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label">Statut</span>
+                            <span class="value optimal">Optimal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="return-chart">
+                    <div class="return-visual">
+                        <div class="pie-chart">
+                            <div class="pie-segment optimal" style="--percentage: 98.86"></div>
+                            <div class="pie-segment problematic" style="--percentage: 1.14"></div>
+                            <div class="pie-center">
+                                <span>98,86%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation des sections -->
+    <nav class="section-nav">
+        <div class="nav-container">
+            <div class="nav-section active" data-section="overview">
+                <i class="fas fa-eye"></i>
+                <span>Vue d'ensemble</span>
+            </div>
+            <div class="nav-section" data-section="trends">
+                <i class="fas fa-chart-line"></i>
+                <span>Tendances Temporelles</span>
+            </div>
+            <div class="nav-section" data-section="behavior">
+                <i class="fas fa-users"></i>
+                <span>Comportements Clients</span>
+            </div>
+            <div class="nav-section" data-section="preferences">
+                <i class="fas fa-heart"></i>
+                <span>Préférences</span>
+            </div>
+            <div class="nav-section" data-section="comparison">
+                <i class="fas fa-store"></i>
+                <span>Comparaison Magasins</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sections de contenu -->
+    <main class="content-sections">
+        <!-- Vue d'ensemble -->
+        <section id="overview" class="content-section active">
+            <div class="section-header">
+                <h2><i class="fas fa-chart-pie"></i> Distribution par Fréquence de Location</h2>
+                <p>Analyse du comportement de location des clients sur la période</p>
+            </div>
+            
+            <div class="dashboard-container">
+                <div class="chart-container">
+                    <canvas id="frequencyChart"></canvas>
+                </div>
+                
+                <div class="stats-breakdown">
+                    <div class="breakdown-card">
+                        <h3><i class="fas fa-user-friends"></i> Segmentation Clients</h3>
+                        <div class="segment-item">
+                            <div class="segment-label">
+                                <span class="segment-color" style="background: #2563eb"></span>
+                                <span>Clients réguliers</span>
+                            </div>
+                            <span class="segment-value">68%</span>
+                        </div>
+                        <div class="segment-item">
+                            <div class="segment-label">
+                                <span class="segment-color" style="background: #7c3aed"></span>
+                                <span>Clients occasionnels</span>
+                            </div>
+                            <span class="segment-value">24%</span>
+                        </div>
+                        <div class="segment-item">
+                            <div class="segment-label">
+                                <span class="segment-color" style="background: #10b981"></span>
+                                <span>Nouveaux clients</span>
+                            </div>
+                            <span class="segment-value">8%</span>
+                        </div>
+                    </div>
+                    
+                    <div class="breakdown-card">
+                        <h3><i class="fas fa-calendar-check"></i> Fréquence Mensuelle</h3>
+                        <div class="frequency-item">
+                            <div class="frequency-bar-container">
+                                <div class="frequency-bar" style="width: 85%">
+                                    <span class="frequency-label">Juillet 2005</span>
+                                    <span class="frequency-value">6,709 locations</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="frequency-item">
+                            <div class="frequency-bar-container">
+                                <div class="frequency-bar" style="width: 72%">
+                                    <span class="frequency-label">Août 2005</span>
+                                    <span class="frequency-value">5,686 locations</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="frequency-item">
+                            <div class="frequency-bar-container">
+                                <div class="frequency-bar" style="width: 35%">
+                                    <span class="frequency-label">Juin 2005</span>
+                                    <span class="frequency-value">2,311 locations</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tendances Temporelles -->
+        <section id="trends" class="content-section">
+            <div class="section-header">
+                <h2><i class="fas fa-chart-line"></i> Tendances Temporelles</h2>
+                <p>Évolution des locations et du chiffre d'affaires sur la période</p>
+            </div>
+            
+            <div class="trends-grid">
+                <div class="trend-card">
+                    <h3><i class="fas fa-calendar-alt"></i> Saisonnalité Mensuelle</h3>
+                    <div class="chart-container">
+                        <canvas id="monthlyTrendsChart"></canvas>
+                    </div>
+                    <div class="trend-insight">
+                        <div class="insight-item positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <div>
+                                <span class="insight-title">Pic estival</span>
+                                <span class="insight-desc">Juillet/Août = 75% de l'activité</span>
+                            </div>
+                        </div>
+                        <div class="insight-item negative">
+                            <i class="fas fa-arrow-down"></i>
+                            <div>
+                                <span class="insight-title">Baisse hivernale</span>
+                                <span class="insight-desc">Février 2006 = 182 locations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="trend-card">
+                    <h3><i class="fas fa-money-bill-wave"></i> Évolution du Panier Moyen</h3>
+                    <div class="chart-container">
+                        <canvas id="basketTrendChart"></canvas>
+                    </div>
+                    <div class="trend-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Max. atteint</span>
+                            <span class="stat-value positive">5.10 $</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Min. enregistré</span>
+                            <span class="stat-value">3.80 $</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Stabilité</span>
+                            <span class="stat-value positive">+8.2%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comportements Clients -->
+        <section id="behavior" class="content-section">
+            <div class="section-header">
+                <h2><i class="fas fa-users"></i> Comportements Clients</h2>
+                <p>Analyse des habitudes de location et de fidélité</p>
+            </div>
+            
+            <div class="behavior-grid">
+                <div class="behavior-card">
+                    <h3><i class="fas fa-crown"></i> Top 10 Clients</h3>
+                    <div class="top-clients">
+                        <div class="client-item gold">
+                            <span class="client-rank">1</span>
+                            <div class="client-info">
+                                <span class="client-name">ELEANOR HUNT</span>
+                                <span class="client-stats">46 locations</span>
+                            </div>
+                            <span class="client-value">+8.7% vs moyenne</span>
+                        </div>
+                        <div class="client-item silver">
+                            <span class="client-rank">2</span>
+                            <div class="client-info">
+                                <span class="client-name">KARL SEAL</span>
+                                <span class="client-stats">45 locations</span>
+                            </div>
+                            <span class="client-value">+6.2% vs moyenne</span>
+                        </div>
+                        <div class="client-item bronze">
+                            <span class="client-rank">3</span>
+                            <div class="client-info">
+                                <span class="client-name">CLARA SHAW</span>
+                                <span class="client-stats">42 locations</span>
+                            </div>
+                            <span class="client-value">-0.8% vs moyenne</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="behavior-card">
+                    <h3><i class="fas fa-user-clock"></i> Clients Inactifs</h3>
+                    <div class="inactive-list">
+                        <div class="inactive-item critical">
+                            <div class="inactive-info">
+                                <span class="inactive-name">Herbert KRUGER</span>
+                                <span class="inactive-days">7,450 jours</span>
+                            </div>
+                            <span class="inactive-status">Perdu</span>
+                        </div>
+                        <div class="inactive-item warning">
+                            <div class="inactive-info">
+                                <span class="inactive-name">Jose ANDREW</span>
+                                <span class="inactive-days">7,448 jours</span>
+                            </div>
+                            <span class="inactive-status">Dormant</span>
+                        </div>
+                        <div class="inactive-item warning">
+                            <div class="inactive-info">
+                                <span class="inactive-name">Vernon CHAPA</span>
+                                <span class="inactive-days">7,448 jours</span>
+                            </div>
+                            <span class="inactive-status">Dormant</span>
+                        </div>
+                    </div>
+                    <div class="reactivation-suggestion">
+                        <i class="fas fa-lightbulb"></i>
+                        <span>Action recommandée : Campagne de réactivation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparaison Magasins -->
+        <section id="comparison" class="content-section">
+            <div class="section-header">
+                <h2><i class="fas fa-store"></i> Comparaison Magasins</h2>
+                <p>Analyse comparative des performances des deux points de vente</p>
+            </div>
+            
+            <div class="comparison-grid">
+                <div class="comparison-card">
+                    <h3><i class="fas fa-chart-pie"></i> Répartition Clients</h3>
+                    <div class="store-comparison">
+                        <div class="store-item store1">
+                            <div class="store-header">
+                                <i class="fas fa-store-alt"></i>
+                                <span>Magasin 1</span>
+                            </div>
+                            <div class="store-stats">
+                                <div class="store-value">326 clients</div>
+                                <div class="store-percentage positive">54.4%</div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 54.4%"></div>
+                            </div>
+                        </div>
+                        <div class="store-item store2">
+                            <div class="store-header">
+                                <i class="fas fa-store-alt"></i>
+                                <span>Magasin 2</span>
+                            </div>
+                            <div class="store-stats">
+                                <div class="store-value">273 clients</div>
+                                <div class="store-percentage">45.6%</div>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 45.6%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="comparison-card">
+                    <h3><i class="fas fa-money-bill-wave"></i> Performance Financière</h3>
+                    <div class="revenue-comparison">
+                        <div class="revenue-item">
+                            <span class="revenue-label">Magasin 1</span>
+                            <span class="revenue-value">33,482.50 $</span>
+                            <div class="revenue-trend neutral">
+                                <i class="fas fa-minus"></i>
+                                <span>Panier: 4.15 $</span>
+                            </div>
+                        </div>
+                        <div class="revenue-item">
+                            <span class="revenue-label">Magasin 2</span>
+                            <span class="revenue-value positive">33,924.06 $</span>
+                            <div class="revenue-trend positive">
+                                <i class="fas fa-arrow-up"></i>
+                                <span>Panier: 4.25 $</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="storeRevenueChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="dashboard-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <i class="fas fa-video"></i>
+                <span>Cotonou Video Club</span>
+            </div>
+            <div class="footer-info">
+                <span>Analyse des Usages et Comportements Clients</span>
+                <span>Données du 24/05/2005 au 14/02/2006</span>
+            </div>
+            <div class="footer-actions">
+                <button class="export-btn">
+                    <i class="fas fa-download"></i>
+                    Exporter PDF
+                </button>
+                <button class="refresh-btn">
+                    <i class="fas fa-sync-alt"></i>
+                    Actualiser
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
